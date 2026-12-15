@@ -1,0 +1,252 @@
+Index: .gitignore
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/.gitignore	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,30 @@
++### IntelliJ IDEA ###
++out/
++!**/src/main/**/out/
++!**/src/test/**/out/
++.kotlin
++
++### Eclipse ###
++.apt_generated
++.classpath
++.factorypath
++.project
++.settings
++.springBeans
++.sts4-cache
++bin/
++!**/src/main/**/bin/
++!**/src/test/**/bin/
++
++### NetBeans ###
++/nbproject/private/
++/nbbuild/
++/dist/
++/nbdist/
++/.nb-gradle/
++
++### VS Code ###
++.vscode/
++
++### Mac OS ###
++.DS_Store
+\ No newline at end of file
+Index: .idea/.gitignore
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/.gitignore b/.idea/.gitignore
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/.idea/.gitignore	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,10 @@
++# Default ignored files
++/shelf/
++/workspace.xml
++# Editor-based HTTP Client requests
++/httpRequests/
++# Ignored default folder with query files
++/queries/
++# Datasource local storage ignored files
++/dataSources/
++/dataSources.local.xml
+Index: .idea/misc.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/misc.xml b/.idea/misc.xml
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/.idea/misc.xml	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,6 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="25" project-jdk-type="JavaSDK">
++    <output url="file://$PROJECT_DIR$/out" />
++  </component>
++</project>
+\ No newline at end of file
+Index: .idea/modules.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/modules.xml b/.idea/modules.xml
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/.idea/modules.xml	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="ProjectModuleManager">
++    <modules>
++      <module fileurl="file://$PROJECT_DIR$/ExercicioModulo24.iml" filepath="$PROJECT_DIR$/ExercicioModulo24.iml" />
++    </modules>
++  </component>
++</project>
+\ No newline at end of file
+Index: .idea/vcs.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/vcs.xml b/.idea/vcs.xml
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/.idea/vcs.xml	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,6 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="VcsDirectoryMappings">
++    <mapping directory="$PROJECT_DIR$" vcs="Git" />
++  </component>
++</project>
+\ No newline at end of file
+Index: ExercicioModulo24.iml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/ExercicioModulo24.iml b/ExercicioModulo24.iml
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/ExercicioModulo24.iml	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,11 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<module type="JAVA_MODULE" version="4">
++  <component name="NewModuleRootManager" inherit-compiler-output="true">
++    <exclude-output />
++    <content url="file://$MODULE_DIR$">
++      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
++    </content>
++    <orderEntry type="inheritedJdk" />
++    <orderEntry type="sourceFolder" forTests="false" />
++  </component>
++</module>
+\ No newline at end of file
+Index: src/EmailNotificador.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/EmailNotificador.java b/src/EmailNotificador.java
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/src/EmailNotificador.java	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,6 @@
++public class EmailNotificador implements Notificador{
++    @Override
++    public void enviarMensagem (String mensagem) {
++        System.out.println("[E-mail] Enviando mensagem: " + mensagem);
++    }
++}
+Index: src/Main.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/Main.java b/src/Main.java
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/src/Main.java	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,19 @@
++public class Main {
++    public static void main(String[] args) {
++        // Testando com E-mail
++        UsuarioService serviceEmail = new UsuarioService(new EmailNotificador());
++        serviceEmail.registrar("João");
++
++        System.out.println("--------------------------");
++
++        // Testando com WhatsApp
++        UsuarioService serviceWhatsapp = new UsuarioService(new WhatsappNotificador());
++        serviceWhatsapp.registrar("Maria");
++
++        System.out.println("--------------------------");
++
++        // Testando com SMS
++        UsuarioService serviceSms = new UsuarioService(new SmsNotificador());
++        serviceSms.registrar("Carlos");
++    }
++}
+Index: src/Notificador.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/Notificador.java b/src/Notificador.java
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/src/Notificador.java	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,4 @@
++//Define o contrato que todas as classes de notificação devem seguir.
++public interface Notificador {
++    void enviarMensagem (String mensagem);
++}
+Index: src/SmsNotificador.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/SmsNotificador.java b/src/SmsNotificador.java
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/src/SmsNotificador.java	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,6 @@
++public class SmsNotificador implements Notificador {
++    @Override
++    public void enviarMensagem (String mensagem) {
++        System.out.println("[SMS] Enviando mensagem: " + mensagem);
++    }
++}
+Index: src/UsuarioService.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/UsuarioService.java b/src/UsuarioService.java
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/src/UsuarioService.java	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,15 @@
++//Classe de Serviço
++
++public class UsuarioService {
++    private final Notificador notificador;
++
++    // Injeção de dependência via construtor
++    public UsuarioService(Notificador notificador) {
++        this.notificador = notificador;
++    }
++
++    public void registrar(String nome) {
++        System.out.println("Usuário " + nome + " registrado!");
++        notificador.enviarMensagem("Bem vindo(a) " + nome + "!");
++    }
++}
+Index: src/WhatsappNotificador.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/WhatsappNotificador.java b/src/WhatsappNotificador.java
+new file mode 100644
+--- /dev/null	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
++++ b/src/WhatsappNotificador.java	(revision 4c706721d5aaaa5cb2b0608014d8451765acd3bc)
+@@ -0,0 +1,6 @@
++public class WhatsappNotificador implements Notificador {
++    @Override
++    public void enviarMensagem(String mensagem) {
++        System.out.println("[WhatsApp] Enviando mensagem: " + mensagem);
++    }
++}
